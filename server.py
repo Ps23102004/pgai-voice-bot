@@ -9,14 +9,18 @@ import audioop
 import base64
 import json
 import os
+import re
 import time
 from datetime import datetime, timezone
+
+import secrets
 
 import httpx
 import uvicorn
 from dotenv import load_dotenv
-from fastapi import FastAPI, Request, WebSocket, WebSocketDisconnect
+from fastapi import Depends, FastAPI, Header, HTTPException, Request, WebSocket, WebSocketDisconnect
 from fastapi.responses import Response
+from twilio.request_validator import RequestValidator
 from twilio.rest import Client
 from twilio.twiml.voice_response import VoiceResponse, Connect
 
@@ -32,10 +36,41 @@ PGAI_TEST_NUMBER = os.environ.get("PGAI_TEST_NUMBER", "+18054398008")
 PUBLIC_BASE_URL = os.environ["PUBLIC_BASE_URL"].rstrip("/")
 
 twilio_client = Client(TWILIO_SID, TWILIO_TOKEN)
+validator = RequestValidator(TWILIO_TOKEN)
 app = FastAPI()
 
 with open(os.path.join(os.path.dirname(__file__), "scenarios", "scenarios.json")) as f:
     SCENARIOS = {s["id"]: s for s in json.load(f)}
+
+# /outbound-call is triggered by our own caller.py, not by Twilio -- it's the
+# one endpoint a Twilio signature can't protect, so it gets a local shared
+# secret instead. Anyone who can call it can place real, billed calls on this
+# Twilio account, so it must not be reachable by an unauthenticated stranger
+# who finds the public tunnel URL.
+INTERNAL_SECRET = os.environ.get("INTERNAL_SECRET") or secrets.token_urlsafe(32)
+if "INTERNAL_SECRET" not in os.environ:
+    print(f"[server] no INTERNAL_SECRET in .env -- generated one for this run: {INTERNAL_SECRET}")
+    print("[server] add INTERNAL_SECRET=<value above> to .env to keep it stable across restarts")
+
+
+def require_internal_secret(x_internal_secret: str | None = Header(default=None)):
+    if not x_internal_secret or not secrets.compare_digest(x_internal_secret, INTERNAL_SECRET):
+        raise HTTPException(status_code=403, detail="forbidden")
+
+
+async def require_twilio_signature(request: Request):
+    """Validate the request actually came from Twilio using their request
+    signature scheme, not just "something POSTed to this URL". Without this,
+    anyone who finds the tunnel URL can forge TwiML/recording callbacks."""
+    signature = request.headers.get("X-Twilio-Signature", "")
+    url = str(request.url)
+    if request.method == "POST":
+        form = await request.form()
+        params = dict(form)
+    else:
+        params = dict(request.query_params)
+    if not validator.validate(url, params, signature):
+        raise HTTPException(status_code=403, detail="invalid Twilio signature")
 
 # Silence-based turn segmentation: end a caller-agent utterance after this
 # much continuous low-energy audio, so we don't cut them off mid-sentence.
@@ -62,10 +97,10 @@ def is_hallucinated_repetition(text: str) -> bool:
     return words.count(most_common) / len(words) > 0.4
 
 
-@app.post("/outbound-call")
+@app.post("/outbound-call", dependencies=[Depends(require_internal_secret)])
 async def outbound_call(scenario_id: str):
     if scenario_id not in SCENARIOS:
-        return {"error": f"unknown scenario_id {scenario_id}"}, 400
+        raise HTTPException(status_code=400, detail=f"unknown scenario_id {scenario_id}")
     call = twilio_client.calls.create(
         to=PGAI_TEST_NUMBER,
         from_=TWILIO_NUMBER,
@@ -80,11 +115,30 @@ async def outbound_call(scenario_id: str):
 
 @app.post("/recording-callback")
 async def recording_callback(request: Request, scenario_id: str):
+    await require_twilio_signature(request)
+
+    if scenario_id not in SCENARIOS:
+        raise HTTPException(status_code=400, detail=f"unknown scenario_id {scenario_id}")
+
     form = await request.form()
     recording_url = form.get("RecordingUrl")  # base URL, no extension
     call_sid = form.get("CallSid")
     if not recording_url:
         return {"ok": False}
+
+    # SSRF guard: RecordingUrl is attacker-controllable form data in principle
+    # (even signature-validated, defense in depth costs nothing here) -- only
+    # ever fetch from Twilio's own API host, never wherever the field points.
+    parsed = httpx.URL(recording_url)
+    if parsed.scheme != "https" or parsed.host != "api.twilio.com":
+        raise HTTPException(status_code=400, detail="RecordingUrl outside expected host")
+
+    # call_sid comes straight from Twilio's own form field, but validate its
+    # shape before it goes into a filesystem path -- real Twilio CallSids are
+    # always "CA" + 32 hex chars.
+    if not call_sid or not re.fullmatch(r"CA[0-9a-fA-F]{32}", call_sid):
+        raise HTTPException(status_code=400, detail="malformed CallSid")
+
     mp3_url = f"{recording_url}.mp3"
     async with httpx.AsyncClient(timeout=30.0) as client:
         resp = await client.get(mp3_url, auth=(TWILIO_SID, TWILIO_TOKEN))
@@ -99,6 +153,9 @@ async def recording_callback(request: Request, scenario_id: str):
 @app.post("/twiml")
 @app.get("/twiml")
 async def twiml(request: Request, scenario_id: str):
+    await require_twilio_signature(request)
+    if scenario_id not in SCENARIOS:
+        raise HTTPException(status_code=400, detail=f"unknown scenario_id {scenario_id}")
     response = VoiceResponse()
     connect = Connect()
     stream = connect.stream(url=f"{PUBLIC_BASE_URL.replace('https', 'wss')}/media-stream")

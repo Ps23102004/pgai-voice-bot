@@ -34,8 +34,12 @@ Four processes, in order (each blocks its terminal — run in separate tabs, or 
 ~/.local/venvs/mlxwhisper/bin/python3 pipeline/stt_server.py    # STT, port 8801
 ~/.local/venvs/kokoro/bin/python3 pipeline/tts_server.py         # TTS, port 8802
 cloudflared tunnel --url http://localhost:8000                   # public tunnel -- copy the URL into .env as PUBLIC_BASE_URL
-uvicorn server:app --host 0.0.0.0 --port 8000 --env-file .env    # main app
+uvicorn server:app --host 0.0.0.0 --port 8000 --env-file .env --proxy-headers --forwarded-allow-ips='*'   # main app
 ```
+
+`--proxy-headers --forwarded-allow-ips='*'` is required, not optional -- the server validates that incoming webhook requests actually came from Twilio (via `X-Twilio-Signature`), which needs the real public HTTPS URL the tunnel forwarded, not the raw local `http://127.0.0.1:8000` uvicorn sees by default.
+
+Also set `INTERNAL_SECRET` in `.env` (any long random string) -- `/outbound-call` requires it as an `X-Internal-Secret` header, since that endpoint places real, billed calls and Twilio's own signature scheme can't protect an endpoint Twilio doesn't call. `caller.py` reads it automatically from `.env`.
 
 Then trigger calls:
 

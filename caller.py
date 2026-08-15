@@ -3,16 +3,26 @@ Usage: python caller.py <scenario_id>
        python caller.py --all   (runs every scenario in scenarios/scenarios.json, sequentially)
 """
 import json
+import os
 import sys
 import time
 
 import httpx
+from dotenv import load_dotenv
+
+load_dotenv(override=True)
 
 SERVER = "http://127.0.0.1:8000"
+INTERNAL_SECRET = os.environ["INTERNAL_SECRET"]
 
 
 def trigger(scenario_id: str):
-    r = httpx.post(f"{SERVER}/outbound-call", params={"scenario_id": scenario_id}, timeout=15.0)
+    r = httpx.post(
+        f"{SERVER}/outbound-call",
+        params={"scenario_id": scenario_id},
+        headers={"X-Internal-Secret": INTERNAL_SECRET},
+        timeout=15.0,
+    )
     r.raise_for_status()
     print(r.json())
 
