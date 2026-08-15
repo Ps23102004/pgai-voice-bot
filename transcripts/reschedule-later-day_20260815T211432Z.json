@@ -1,0 +1,21 @@
+{
+  "scenario_id": "reschedule-later-day",
+  "stream_sid": "MZ5aede988c0ecd5f8634e99365213ebe0",
+  "turns": [
+    {
+      "t": 1.73,
+      "role": "patient",
+      "text": "Hi, I need to reschedule an appointment I have coming up."
+    },
+    {
+      "t": 13.47,
+      "role": "agent",
+      "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "t": 14.49,
+      "role": "patient",
+      "text": "I need to move my Thursday afternoon appointment."
+    }
+  ]
+}

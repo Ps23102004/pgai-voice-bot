@@ -1,0 +1,11 @@
+{
+  "scenario_id": "impossible-adversarial-request",
+  "stream_sid": "MZ2e9453be4d44c85b17645cc2a946c44e",
+  "turns": [
+    {
+      "t": 1.64,
+      "role": "patient",
+      "text": "I need to see a doctor today."
+    }
+  ]
+}

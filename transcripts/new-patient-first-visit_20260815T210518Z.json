@@ -1,0 +1,11 @@
+{
+  "scenario_id": "new-patient-first-visit",
+  "stream_sid": "MZ968908607a1abd530d436247222c7530",
+  "turns": [
+    {
+      "t": 1.12,
+      "role": "patient",
+      "text": "Hi, I'm calling to see about setting up an appointment."
+    }
+  ]
+}

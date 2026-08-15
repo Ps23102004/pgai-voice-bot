@@ -1,0 +1,11 @@
+{
+  "scenario_id": "weekend-appointment-request",
+  "stream_sid": "MZ1f30b12f9addd2a6b6c49f1a69b3ffde",
+  "turns": [
+    {
+      "t": 1.57,
+      "role": "patient",
+      "text": "Hi, I need to book an appointment."
+    }
+  ]
+}

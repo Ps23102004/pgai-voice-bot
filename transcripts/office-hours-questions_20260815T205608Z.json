@@ -1,0 +1,31 @@
+{
+  "scenario_id": "office-hours-questions",
+  "stream_sid": "MZ6cafe2065ab5ba9c44adea5c83ded4a8",
+  "turns": [
+    {
+      "t": 1.79,
+      "role": "patient",
+      "text": "Hi, I'm calling to check the hours for your clinic."
+    },
+    {
+      "t": 13.93,
+      "role": "agent",
+      "text": "things are calling pivot point orthopedics part of pretty good AI how may I help you today"
+    },
+    {
+      "t": 15.11,
+      "role": "patient",
+      "text": "I'm trying to figure out when the office is open. I'm driving over right now."
+    },
+    {
+      "t": 32.12,
+      "role": "agent",
+      "text": "Pivot Point Orthopedics is open Monday through Friday. On Saturdays and Sundays, the clinic is closed. Would you like the specific weekday hours?"
+    },
+    {
+      "t": 33.46,
+      "role": "patient",
+      "text": "Yes, I would like the weekday hours. I'm wondering if you open early on Mondays?"
+    }
+  ]
+}

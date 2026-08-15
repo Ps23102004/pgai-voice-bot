@@ -1,0 +1,21 @@
+{
+  "scenario_id": "insurance-acceptance-check",
+  "stream_sid": "MZ66721c524568f7484ca658785a80b8f8",
+  "turns": [
+    {
+      "t": 2.02,
+      "role": "patient",
+      "text": "Hi, I'm trying to see if you guys take my new insurance before I make an appointment."
+    },
+    {
+      "t": 13.79,
+      "role": "agent",
+      "text": "pivot point orthopedics. Part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "t": 15.44,
+      "role": "patient",
+      "text": "I need to know if you take my insurance. It's one of those regional ones. Something CareFirst maybe?"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "scenario_id": "confusing-multi-part-request",
+  "stream_sid": "MZd8337b770bae3c3ed7b109ef42e7b2d6",
+  "turns": [
+    {
+      "t": 1.85,
+      "role": "patient",
+      "text": "Hello, I need to talk to someone about an appointment and a refill."
+    },
+    {
+      "t": 13.55,
+      "role": "agent",
+      "text": "Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "t": 15.09,
+      "role": "patient",
+      "text": "Yes, I need to move my son's appointment. It's for next Tuesday, I think. [background noise]"
+    },
+    {
+      "t": 26.39,
+      "role": "agent",
+      "text": "Can you please provide your son's full name and date of birth?"
+    },
+    {
+      "t": 27.83,
+      "role": "patient",
+      "text": "Oh, no, wait. Is this about my son or me? I need my refill too. The pills are running low."
+    },
+    {
+      "t": 42.92,
+      "role": "agent",
+      "text": "I can help with both, but first I need to identify you. Please tell me your full name and date of birth."
+    },
+    {
+      "t": 44.35,
+      "role": "patient",
+      "text": "I'm Ada Adebanjo. And my son is Mark. Can you look up Mark's appointment? [background noise]"
+    },
+    {
+      "t": 58.99,
+      "role": "agent",
+      "text": "I'll need Mark's full name and date of birth to look up his appointment. Could you provide those details?"
+    },
+    {
+      "t": 61.18,
+      "role": "patient",
+      "text": "Mark? Yes, Mark is the one. He's the one with the knee thing. Oh, and by the way, can you also check my blood pressure medication? I need that refilled. [background noise]"
+    },
+    {
+      "t": 84.84,
+      "role": "agent",
+      "text": "No problem. To help with both Mark's appointment and your medication refill, I'll meet Mark's date of birth and your date of birth. Could you share those with me?"
+    },
+    {
+      "t": 86.12,
+      "role": "patient",
+      "text": "Sorry, the TV is on, say that again. Which one first? Mark's or mine?"
+    },
+    {
+      "t": 97.26,
+      "role": "agent",
+      "text": "We'll start with Mark. What is Mark's day of birth?"
+    },
+    {
+      "t": 98.87,
+      "role": "patient",
+      "text": "His birthday is the seventeenth. And the year is ninety-three. That's Mark. Now, what about my refill? [background noise]"
+    },
+    {
+      "t": 112.12,
+      "role": "agent",
+      "text": "Thanks. What month was Mark born?"
+    },
+    {
+      "t": 113.66,
+      "role": "patient",
+      "text": "It's June. June seventeenth, ninety-three. Now, about my pills. I need my refill, please. [background noise]"
+    },
+    {
+      "t": 128.8,
+      "role": "agent",
+      "text": "I'll help with your refill right after we finish with Mark. Can you please spell Mark's last name for me?"
+    },
+    {
+      "t": 130.39,
+      "role": "patient",
+      "text": "His last name is Smith. Yes, Smith. So, when can we move his Tuesday appointment? [background noise]"
+    },
+    {
+      "t": 150.19,
+      "role": "agent",
+      "text": "to look up Mark's record. Can you tell me the phone number you have on file for him? If you're not sure, I can confirm his full name and date of birth with you and him. Which would you prefer?"
+    },
+    {
+      "t": 150.53,
+      "role": "patient",
+      "text": "I need to go now, thanks for your help. Bye."
+    }
+  ]
+}

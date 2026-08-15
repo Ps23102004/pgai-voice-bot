@@ -1,0 +1,96 @@
+{
+  "scenario_id": "follow-up-provider-match",
+  "stream_sid": "MZ26edb6048cb588b03d2969e666bf1131",
+  "turns": [
+    {
+      "t": 1.58,
+      "role": "patient",
+      "text": "Hi, I need to schedule a follow-up appointment."
+    },
+    {
+      "t": 13.68,
+      "role": "agent",
+      "text": "Opprima el dos."
+    },
+    {
+      "t": 14.37,
+      "role": "patient",
+      "text": "I need to see Dr. Okafor."
+    },
+    {
+      "t": 24.56,
+      "role": "agent",
+      "text": "I see you're calling from the number we have on file. Am I speaking with Marcus?"
+    },
+    {
+      "t": 25.62,
+      "role": "patient",
+      "text": "Yes, that's me. I'm Dana Reyes. I need to book a follow-up."
+    },
+    {
+      "t": 35.07,
+      "role": "agent",
+      "text": "Thanks, Marcus. Please provide your date of birth."
+    },
+    {
+      "t": 36.02,
+      "role": "patient",
+      "text": "It's May 14th, 1966."
+    },
+    {
+      "t": 49.32,
+      "role": "agent",
+      "text": "Just to confirm, you'd like to book a follow-up consultation today. Is that right?"
+    },
+    {
+      "t": 50.28,
+      "role": "patient",
+      "text": "Yes, that's correct. I need to see Dr. Okafor."
+    },
+    {
+      "t": 77.2,
+      "role": "agent",
+      "text": "appointments with Dr. Okafer. I don't see any openings listed for Dr. Okafer right now. Would you like to see available times with another provider or should I check for a different date? One moment while I look for available times with Dr. Okafer."
+    },
+    {
+      "t": 78.37,
+      "role": "patient",
+      "text": "Can you check for mornings? I usually go around nine."
+    },
+    {
+      "t": 95.9,
+      "role": "agent",
+      "text": "I don't see any morning appointments available with Dr. O'Kefur this week. Would you like to try a different week, or are you open to seeing another provider in the morning?"
+    },
+    {
+      "t": 97.11,
+      "role": "patient",
+      "text": "Do you have anyone else who specializes in knees? I really like Dr. Okafor."
+    },
+    {
+      "t": 114.63,
+      "role": "agent",
+      "text": "Dr. Alkeffer is not showing any openings this week, but I can check for other knee specialists at Pivot Point. Would you like to see the next available morning appointment with another knee specialist?"
+    },
+    {
+      "t": 116.46,
+      "role": "patient",
+      "text": "Okay, if you have someone, I'd like to see them, but I really hope it's Dr. Okafor. What's the next morning opening you have?"
+    },
+    {
+      "t": 138.85,
+      "role": "agent",
+      "text": "The next available morning appointment is Tuesday, August 18th at 8 a.m. or 9 a.m. with Dr. Doody Hauser. Would you like to book one of those times?"
+    },
+    {
+      "t": 140.33,
+      "role": "patient",
+      "text": "I don't think I can see Dr. Hauser. Can you check if Dr. Okafor has anything later next week?"
+    },
+    {
+      "t": 150.39,
+      "role": "patient",
+      "text": "I need to go now, thanks for your help. Bye."
+    }
+  ]
+}

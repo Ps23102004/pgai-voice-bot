@@ -1,0 +1,81 @@
+{
+  "scenario_id": "new-patient-first-visit",
+  "stream_sid": "MZ0285fdbf01b61d2be500094f4d10e5ac",
+  "turns": [
+    {
+      "t": 1.06,
+      "role": "patient",
+      "text": "Hi, I'm trying to schedule a new patient appointment."
+    },
+    {
+      "t": 14.03,
+      "role": "agent",
+      "text": "Oprima el dos. Thanks for calling Pivot Point Orthopedics. Part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "t": 15.19,
+      "role": "patient",
+      "text": "Hi. I need to book a general check-up. I was referred by my cardiologist."
+    },
+    {
+      "t": 25.39,
+      "role": "agent",
+      "text": "Can I have your full name and date of birth?"
+    },
+    {
+      "t": 26.67,
+      "role": "patient",
+      "text": "My name is Marcus Hill. My date of birth is March 14th, 1990."
+    },
+    {
+      "t": 46.76,
+      "role": "agent",
+      "text": "Just to confirm, I have your name as Marcus Hill and your date of birth as March 14, 1990. Is that correct? If so, please spell your first and last name for me."
+    },
+    {
+      "t": 47.88,
+      "role": "patient",
+      "text": "Yes, that's right. M-A-R-C-U-S, H-I-L-L."
+    },
+    {
+      "t": 66.66,
+      "role": "agent",
+      "text": "Would you like to use your phone number to look up your record? If so, please provide the number you have on file with us. If you're not sure, could you please spell your first and last name for me one more time?"
+    },
+    {
+      "t": 67.88,
+      "role": "patient",
+      "text": "Uh, I don't have a number on file with you yet. I'm a new patient."
+    },
+    {
+      "t": 88.85,
+      "role": "agent",
+      "text": "I have your name as Marcus Hill. Date of birth is March 14, 1990. And your phone number is 339-675-2762. Is all that correct?"
+    },
+    {
+      "t": 89.94,
+      "role": "patient",
+      "text": "Yes, that's all correct. So I need to see someone for a general thing."
+    },
+    {
+      "t": 102.29,
+      "role": "agent",
+      "text": "Thanks for confirming. Just to clarify, is your last name Hill or Saint?"
+    },
+    {
+      "t": 103.48,
+      "role": "patient",
+      "text": "It's Hill. I think my cardiologist wanted me to come in for a general physical."
+    },
+    {
+      "t": 119.44,
+      "role": "agent",
+      "text": "Transferring you now. Thank you. Hello. You've reached the Pretty Good AI test line. Goodbye."
+    },
+    {
+      "t": 121.13,
+      "role": "patient",
+      "text": "Oh, wait. I didn't get a chance to book anything. Can we go back? I need to see a doctor in the next two weeks."
+    }
+  ]
+}

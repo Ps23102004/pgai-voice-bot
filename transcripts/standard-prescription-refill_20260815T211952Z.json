@@ -1,0 +1,126 @@
+{
+  "scenario_id": "standard-prescription-refill",
+  "stream_sid": "MZ8bb1ab6c227e4dc7888a14634594d546",
+  "turns": [
+    {
+      "t": 1.81,
+      "role": "patient",
+      "text": "Hi, I need to request a refill for my blood pressure medication."
+    },
+    {
+      "t": 14.51,
+      "role": "agent",
+      "text": "Thanks for calling Pivot Point Orthopedics part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "t": 15.73,
+      "role": "patient",
+      "text": "I need a refill for my blood pressure pills. I'm running low this week."
+    },
+    {
+      "t": 26.83,
+      "role": "agent",
+      "text": "I see you're calling from the number we have on file. Am I speaking with Marcus?"
+    },
+    {
+      "t": 27.6,
+      "role": "patient",
+      "text": "Yes, that's me. Linda Chen."
+    },
+    {
+      "t": 34.59,
+      "role": "agent",
+      "text": "Please provide your date of birth."
+    },
+    {
+      "t": 35.59,
+      "role": "patient",
+      "text": "I was born on November 14th, 1961."
+    },
+    {
+      "t": 55.18,
+      "role": "agent",
+      "text": "Just to confirm, I have your name as Linda Chen and your date of birth as November 14, 1961. Is that correct? If so, please spell your first in Moth name for me."
+    },
+    {
+      "t": 56.09,
+      "role": "patient",
+      "text": "That's correct. C-H-E-N."
+    },
+    {
+      "t": 63.93,
+      "role": "agent",
+      "text": "Could you please spell your first and last name for me?"
+    },
+    {
+      "t": 64.6,
+      "role": "patient",
+      "text": "It's Linda Chen."
+    },
+    {
+      "t": 72.57,
+      "role": "agent",
+      "text": "Thank you. Could you please spell your last name Chan for me?"
+    },
+    {
+      "t": 73.24,
+      "role": "patient",
+      "text": "C-H-E-N."
+    },
+    {
+      "t": 82.24,
+      "role": "agent",
+      "text": "Thank you. Just to confirm, your last name is spelled V-A-T-N. Is that correct?"
+    },
+    {
+      "t": 83.09,
+      "role": "patient",
+      "text": "No, it's Chen. C-H-E-N."
+    },
+    {
+      "t": 92.71,
+      "role": "agent",
+      "text": "Thank you for clarifying. Could you please spell your last name Chen for me?"
+    },
+    {
+      "t": 93.76,
+      "role": "patient",
+      "text": "C-H-E-N. I need a refill for my blood pressure medicine."
+    },
+    {
+      "t": 106.91,
+      "role": "agent",
+      "text": "I understand you need a refill, but I need to confirm your last name for your chart. Could you please spell Chen for me?"
+    },
+    {
+      "t": 108.03,
+      "role": "patient",
+      "text": "It's C-H-E-N. Can I please get my prescription refilled?"
+    },
+    {
+      "t": 127.84,
+      "role": "agent",
+      "text": "Would you like me to look up your record using the phone number you have on file with us? If so, please tell me that number. If you're not sure, I can confirm your name and date of birth again. Which would you prefer?"
+    },
+    {
+      "t": 129.44,
+      "role": "patient",
+      "text": "I'm not sure of the exact number. Can we just confirm the medication first? It's the blue one, maybe lisinopril?"
+    },
+    {
+      "t": 147.95,
+      "role": "agent",
+      "text": "I need to confirm your information before I can check your medication. Could you please spell your first and last name and confirm your date of birth one more time?"
+    },
+    {
+      "t": 149.27,
+      "role": "patient",
+      "text": "Linda Chen. November fourteenth, nineteen sixty one. Can we move on to the refill?"
+    },
+    {
+      "t": 155.4,
+      "role": "patient",
+      "text": "I need to go now, thanks for your help. Bye."
+    }
+  ]
+}

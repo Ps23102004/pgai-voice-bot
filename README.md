@@ -4,8 +4,8 @@ Automated voice bot that calls Pretty Good AI's test line, roleplays patients ac
 
 ## Results
 
-- **11 valid test calls** (see `transcripts/` and `recordings/`)
-- **[BUG_REPORT.md](./BUG_REPORT.md)** — headline finding: the target agent goes silent after its greeting and completes 0 of 11 tasks
+- **24 test calls across two rounds** (11 initial + 13 re-test, after fixing a bug in our own harness — see the correction note in [BUG_REPORT.md](./BUG_REPORT.md)) (see `transcripts/` and `recordings/`)
+- **[BUG_REPORT.md](./BUG_REPORT.md)** — headline finding: after identity verification succeeds, the agent announces a transfer and hangs up on a dead line, reproduced twice at nearly identical elapsed time; a separate identity-verification loop blocks task completion in several other scenarios
 
 ## Setup
 

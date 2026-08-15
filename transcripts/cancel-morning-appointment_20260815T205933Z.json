@@ -1,0 +1,91 @@
+{
+  "scenario_id": "cancel-morning-appointment",
+  "stream_sid": "MZ3196c4de46e4d1a04e859da8fb12e1a4",
+  "turns": [
+    {
+      "t": 1.48,
+      "role": "patient",
+      "text": "Hi, I need to cancel an appointment."
+    },
+    {
+      "t": 13.57,
+      "role": "agent",
+      "text": "orthopedics part of pretty good AI how may I help you today"
+    },
+    {
+      "t": 14.71,
+      "role": "patient",
+      "text": "It's Greg Sullivan. I need to cancel an appointment I have coming up."
+    },
+    {
+      "t": 27.16,
+      "role": "agent",
+      "text": "I see you're calling from the number we have on file. Am I speaking with Marcus?"
+    },
+    {
+      "t": 28.2,
+      "role": "patient",
+      "text": "Yes, that's me. I need to cancel the Monday morning appointment."
+    },
+    {
+      "t": 36.79,
+      "role": "agent",
+      "text": "Please provide your date of birth."
+    },
+    {
+      "t": 38.01,
+      "role": "patient",
+      "text": "It's Greg Sullivan. My date of birth is October 12th, 1975."
+    },
+    {
+      "t": 51.53,
+      "role": "agent",
+      "text": "Just to confirm, could you please spell your first and last name for me?"
+    },
+    {
+      "t": 52.78,
+      "role": "patient",
+      "text": "It's G-R-E-G, and my last name is S-U-L-L-I-V-A-N."
+    },
+    {
+      "t": 61.15,
+      "role": "agent",
+      "text": "Go ahead and spell your last name, please."
+    },
+    {
+      "t": 62.35,
+      "role": "patient",
+      "text": "I already did. It's Sullivan. I just want to cancel the Monday morning thing."
+    },
+    {
+      "t": 73.85,
+      "role": "agent",
+      "text": "To help with that, can you confirm the phone number you have on file with us?"
+    },
+    {
+      "t": 74.88,
+      "role": "patient",
+      "text": "It's the number I'm calling from. I need to cancel the Monday appointment."
+    },
+    {
+      "t": 88.9,
+      "role": "agent",
+      "text": "I have your number is 339-675-2762. Is that correct?"
+    },
+    {
+      "t": 89.98,
+      "role": "patient",
+      "text": "Yes, that's the right one. I need to cancel the Monday morning appointment."
+    },
+    {
+      "t": 119.82,
+      "role": "agent",
+      "text": "I can't cancel the appointment right now. I'll connect you to our patient support team for help. Please stay on the line. Transferring you now. Thank you. Hello, you've reached the Pretty Good AI test line. Goodbye."
+    },
+    {
+      "t": 121.26,
+      "role": "patient",
+      "text": "Wait, I'm still on the line. Can someone just confirm the date? It's the Monday morning one."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "scenario_id": "quick-routine-booking",
+  "stream_sid": "MZe502748b0773b7dd23770d325d98eafa",
+  "turns": [
+    {
+      "t": 1.45,
+      "role": "patient",
+      "text": "Hi, I need to get a flu shot."
+    },
+    {
+      "t": 14.11,
+      "role": "agent",
+      "text": "Para espa\u00f1ol, oprima el dos. Thanks for calling Pivot Point Orthopedics. Pretty good AI. How may I help you today?"
+    },
+    {
+      "t": 15.42,
+      "role": "patient",
+      "text": "I need a flu shot. Is that something you guys do?"
+    },
+    {
+      "t": 34.68,
+      "role": "agent",
+      "text": "We don't offer flu shots at Pivot Point Orthopedics. We focus on joint, muscle, and bone care. If you need help with an orthopedic issue or want to schedule an appointment, I can help with that."
+    },
+    {
+      "t": 36.33,
+      "role": "patient",
+      "text": "Oh, okay. I'm sorry. Wrong place. Do you happen to know if there's a place nearby that does shots?"
+    }
+  ]
+}
