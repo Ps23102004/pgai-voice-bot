@@ -1,0 +1,251 @@
+{
+  "scenario_id": "quick-routine-booking",
+  "stream_sid": "MZ127089ad64ab1298d7d4b5fb8bf0a10c",
+  "turns": [
+    {
+      "t": 2.08,
+      "role": "patient",
+      "text": "Hi, I need to get a flu shot."
+    },
+    {
+      "t": 13.98,
+      "role": "agent",
+      "text": "This call may be recorded for quality and training purposes. Para Espa\u00f1ol, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "t": 14.68,
+      "role": "patient",
+      "text": "I need a flu shot, not an orthopedic thing. What time do you have available tomorrow?"
+    },
+    {
+      "t": 15.84,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 16.28,
+      "role": "patient",
+      "text": "I'm trying to get a flu shot. Do you guys offer those?"
+    },
+    {
+      "t": 17.25,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 17.7,
+      "role": "patient",
+      "text": "Yeah, I need one tomorrow afternoon. I'm really in a rush."
+    },
+    {
+      "t": 21.95,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 22.55,
+      "role": "patient",
+      "text": "What times are open tomorrow afternoon? Just need a slot."
+    },
+    {
+      "t": 23.53,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 24.22,
+      "role": "patient",
+      "text": "Okay, what's the earliest you have for tomorrow? I'm free all afternoon, really."
+    },
+    {
+      "t": 25.31,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 25.8,
+      "role": "patient",
+      "text": "So, can I get a time for tomorrow? Like, after 1 PM?"
+    },
+    {
+      "t": 26.78,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 27.36,
+      "role": "patient",
+      "text": "Is there anything I need to bring, or is it just the appointment? I need to be quick."
+    },
+    {
+      "t": 28.45,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 28.89,
+      "role": "patient",
+      "text": "Let's just get a time booked. Tomorrow afternoon, please."
+    },
+    {
+      "t": 32.95,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 33.58,
+      "role": "patient",
+      "text": "I just need a flu shot tomorrow. What's the next available opening?"
+    },
+    {
+      "t": 34.65,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 35.36,
+      "role": "patient",
+      "text": "Is there anything I need to tell you about my insurance? Or can we just get the appointment first?"
+    },
+    {
+      "t": 36.61,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 37.26,
+      "role": "patient",
+      "text": "No, I don't want to talk about insurance right now. I just need a time slot for tomorrow afternoon. Can you give me an opening?"
+    },
+    {
+      "t": 40.67,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 41.33,
+      "role": "patient",
+      "text": "Fine, what's the absolute earliest tomorrow? I'm leaving for work soon."
+    },
+    {
+      "t": 42.91,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 43.46,
+      "role": "patient",
+      "text": "Is there anything you can do to make it sooner than 2 PM? I'm in a rush."
+    },
+    {
+      "t": 44.54,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 44.96,
+      "role": "patient",
+      "text": "So, tomorrow at 2 PM, is that confirmed?"
+    },
+    {
+      "t": 49.2,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 49.82,
+      "role": "patient",
+      "text": "Okay, so I'll take the 2 PM slot. Please confirm that."
+    },
+    {
+      "t": 50.83,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 51.19,
+      "role": "patient",
+      "text": "Great. Thanks. Bye."
+    },
+    {
+      "t": 52.01,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 52.36,
+      "role": "patient",
+      "text": "(Hangs up)"
+    },
+    {
+      "t": 57.75,
+      "role": "agent",
+      "text": "formul formul formul formul formul"
+    },
+    {
+      "t": 58.32,
+      "role": "patient",
+      "text": "(Muttering under breath) Ugh."
+    },
+    {
+      "t": 59.15,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 59.49,
+      "role": "patient",
+      "text": "I need to go now. Thanks."
+    },
+    {
+      "t": 60.32,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 60.57,
+      "role": "patient",
+      "text": "Bye."
+    },
+    {
+      "t": 61.31,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 61.56,
+      "role": "patient",
+      "text": "(Hangs up)"
+    },
+    {
+      "t": 62.31,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 62.57,
+      "role": "patient",
+      "text": "(Silence)"
+    },
+    {
+      "t": 65.35,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 65.72,
+      "role": "patient",
+      "text": "(Silence)"
+    },
+    {
+      "t": 66.48,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 66.8,
+      "role": "patient",
+      "text": "(Sighs heavily)"
+    }
+  ]
+}

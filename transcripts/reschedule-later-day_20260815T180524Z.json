@@ -1,0 +1,131 @@
+{
+  "scenario_id": "reschedule-later-day",
+  "stream_sid": "MZ846988b0626262903d3826ab3130806b",
+  "turns": [
+    {
+      "t": 2.08,
+      "role": "patient",
+      "text": "Hi, I need to reschedule an appointment."
+    },
+    {
+      "t": 13.66,
+      "role": "agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol o prima y dos. Thanks for calling Pivot Point Orthopedics part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "t": 14.3,
+      "role": "patient",
+      "text": "Hi, I need to move an appointment I have on Thursday."
+    },
+    {
+      "t": 15.31,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 15.73,
+      "role": "patient",
+      "text": "I'm Aisha Johnson. I have an appointment on Thursday at 2 PM."
+    },
+    {
+      "t": 16.83,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 17.17,
+      "role": "patient",
+      "text": "Is there anything else I can help you with today?"
+    },
+    {
+      "t": 18.08,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 18.54,
+      "role": "patient",
+      "text": "I need to reschedule the Thursday appointment. Can I move it to later in the week?"
+    },
+    {
+      "t": 20.14,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 20.59,
+      "role": "patient",
+      "text": "I was hoping to get it moved to a Friday afternoon if possible."
+    },
+    {
+      "t": 22.12,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 22.44,
+      "role": "patient",
+      "text": "Do you have anything on Friday afternoon?"
+    },
+    {
+      "t": 26.5,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 27.13,
+      "role": "patient",
+      "text": "Oh, I'm sorry. Can you check for Friday afternoon openings?"
+    },
+    {
+      "t": 28.19,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 28.75,
+      "role": "patient",
+      "text": "No, it looks like Friday is booked up completely. What else do you have?"
+    },
+    {
+      "t": 31.84,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 32.34,
+      "role": "patient",
+      "text": "Is Saturday morning open at all?"
+    },
+    {
+      "t": 33.26,
+      "role": "agent",
+      "text": "You did leave."
+    },
+    {
+      "t": 33.85,
+      "role": "patient",
+      "text": "I see. Is there anything available on Friday morning before 1 PM?"
+    },
+    {
+      "t": 34.95,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 35.5,
+      "role": "patient",
+      "text": "What about next Tuesday? I'd need something after 1 PM."
+    },
+    {
+      "t": 36.49,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 36.77,
+      "role": "patient",
+      "text": ""
+    }
+  ]
+}

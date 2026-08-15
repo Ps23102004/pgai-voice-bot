@@ -1,0 +1,81 @@
+{
+  "scenario_id": "office-hours-questions",
+  "stream_sid": "MZ448eb16163b5a8fbbe64062c8087d6ef",
+  "turns": [
+    {
+      "t": 1.39,
+      "role": "patient",
+      "text": "Hi, I was hoping to call and see what your hours are."
+    },
+    {
+      "t": 13.76,
+      "role": "agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "t": 14.51,
+      "role": "patient",
+      "text": "I'm calling about your regular business hours. I'm trying to drive over right now."
+    },
+    {
+      "t": 15.66,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 16.29,
+      "role": "patient",
+      "text": "Could you tell me what time you open on a Monday? I need to know if I can get here early."
+    },
+    {
+      "t": 17.46,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 17.99,
+      "role": "patient",
+      "text": "Just to be clear, are you open on Mondays at all? I'm driving from out of town."
+    },
+    {
+      "t": 22.19,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 22.91,
+      "role": "patient",
+      "text": "Is this the clinic at 1240 something road? I'm a little confused about the address."
+    },
+    {
+      "t": 24.1,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 24.53,
+      "role": "patient",
+      "text": "So, what are the regular hours for this location? I need to know before I head out."
+    },
+    {
+      "t": 25.68,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 26.18,
+      "role": "patient",
+      "text": "Okay, what is the correct address for this practice? I'm having trouble with the location."
+    },
+    {
+      "t": 27.36,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 27.76,
+      "role": "patient",
+      "text": "Great, thank you so much. Bye."
+    }
+  ]
+}

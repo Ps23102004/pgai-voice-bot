@@ -1,0 +1,19 @@
+Scenario: standard-prescription-refill
+
+[  1.34s] PATIENT: Hi, I need to ask for a refill on my blood pressure medicine.
+[ 14.24s] AGENT: This call may be recorded for quality and training purposes. Para Español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[ 15.08s] PATIENT: I'm not looking for orthopedics. I'm Linda Chen, and I need a refill for my blood pressure pills.
+[ 16.30s] AGENT: Thank you.
+[ 16.79s] PATIENT: Can you help me get a refill for my blood pressure medication? I'm running low this week.
+[ 17.91s] AGENT: Thank you.
+[ 18.42s] PATIENT: I think it's something for high blood pressure. It's the blue one, maybe... lisinopril?
+[ 22.60s] AGENT: You
+[ 23.41s] PATIENT: Yes, that's the one. Can you send the refill to my usual pharmacy? It's the CVS on Main Street.
+[ 25.22s] AGENT: Thank you.
+[ 25.76s] PATIENT: Is that the CVS on Elm Street? I can't remember if it's Main or Elm.
+[ 26.88s] AGENT: Thank you.
+[ 27.41s] PATIENT: Yes, the one on Elm Street. Can you make sure it goes to that one?
+[ 28.43s] AGENT: Thank you.
+[ 29.13s] PATIENT: Okay, so I need a refill for lisinopril, and it needs to go to CVS on Elm Street. Do you need a prescription number?
+[ 30.59s] AGENT: Thank you.
+[ 31.18s] PATIENT: I don't have the number right now. Can you just process the refill request for me?

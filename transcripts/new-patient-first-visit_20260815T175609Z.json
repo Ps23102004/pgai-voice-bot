@@ -1,0 +1,251 @@
+{
+  "scenario_id": "new-patient-first-visit",
+  "stream_sid": "MZ68f9ac17254d39ee266cd8741cc4ffcb",
+  "turns": [
+    {
+      "t": 1.67,
+      "role": "patient",
+      "text": "Hi, I'm trying to book an appointment."
+    },
+    {
+      "t": 8.15,
+      "role": "agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol, oprima el dos."
+    },
+    {
+      "t": 9.03,
+      "role": "patient",
+      "text": "Oh, no, I'm good in English. I need to book an appointment with a doctor."
+    },
+    {
+      "t": 12.72,
+      "role": "agent",
+      "text": "Thank you for calling Pivot Point Orthopedics. Would you like to..."
+    },
+    {
+      "t": 13.25,
+      "role": "patient",
+      "text": "I need a general check-up. I was referred by my cardiologist."
+    },
+    {
+      "t": 14.32,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 14.76,
+      "role": "patient",
+      "text": "My name is Marcus Hill. I think I need to see someone for a general physical."
+    },
+    {
+      "t": 15.82,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 16.52,
+      "role": "patient",
+      "text": "My date of birth is... uh... is it October... the ninth? And the year is 1990?"
+    },
+    {
+      "t": 20.8,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 21.43,
+      "role": "patient",
+      "text": "Uh, yeah. I'm 34. That should be right."
+    },
+    {
+      "t": 22.87,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 23.43,
+      "role": "patient",
+      "text": "Okay, so I was hoping to get in sometime in the next couple of weeks if possible."
+    },
+    {
+      "t": 24.54,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 24.98,
+      "role": "patient",
+      "text": "Whenever you can is fine by me. I'm pretty flexible."
+    },
+    {
+      "t": 28.0,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 28.83,
+      "role": "patient",
+      "text": "Well, if there's anything sooner, I'd really appreciate it. I'm a bit nervous, so sooner would be better."
+    },
+    {
+      "t": 30.05,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 30.46,
+      "role": "patient",
+      "text": "What days do you have open in the next ten days?"
+    },
+    {
+      "t": 31.36,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 31.78,
+      "role": "patient",
+      "text": "Do you have anything available around Tuesday or Wednesday of next week?"
+    },
+    {
+      "t": 32.84,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 33.32,
+      "role": "patient",
+      "text": "What time slots do you have then? I'm okay with morning or afternoon."
+    },
+    {
+      "t": 34.37,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 34.85,
+      "role": "patient",
+      "text": "Is there anything on the 15th? I could do morning or afternoon."
+    },
+    {
+      "t": 35.88,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 36.3,
+      "role": "patient",
+      "text": "What about the 17th? Is that open?"
+    },
+    {
+      "t": 37.19,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 37.76,
+      "role": "patient",
+      "text": "Okay, the 17th... what times do you have on the 17th?"
+    },
+    {
+      "t": 38.99,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 39.55,
+      "role": "patient",
+      "text": "Could I get an appointment for the 17th? Maybe in the afternoon?"
+    },
+    {
+      "t": 43.47,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 43.98,
+      "role": "patient",
+      "text": "Yeah, the afternoon would be best for me."
+    },
+    {
+      "t": 44.85,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 45.44,
+      "role": "patient",
+      "text": "Can we get me scheduled for something on the 17th? Any time after 1 PM?"
+    },
+    {
+      "t": 49.65,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 50.32,
+      "role": "patient",
+      "text": "Okay, I'll take the 2:30 PM slot on the 17th. Does that work?"
+    },
+    {
+      "t": 54.51,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 55.61,
+      "role": "patient",
+      "text": "That's great. So, just to confirm, that's Marcus Hill, DOB is October 9th, 1990, for a general check-up on the 17th at 2:30 PM. Is that correct?"
+    },
+    {
+      "t": 57.52,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 58.07,
+      "role": "patient",
+      "text": "Yes, that's all correct. Thank you so much for helping me get this set up."
+    },
+    {
+      "t": 59.1,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 59.52,
+      "role": "patient",
+      "text": "You're welcome. I appreciate your help. Bye."
+    },
+    {
+      "t": 62.84,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 63.2,
+      "role": "patient",
+      "text": "Goodbye."
+    },
+    {
+      "t": 63.96,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 64.21,
+      "role": "patient",
+      "text": "Bye."
+    },
+    {
+      "t": 68.5,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 68.9,
+      "role": "patient",
+      "text": "Bye."
+    }
+  ]
+}

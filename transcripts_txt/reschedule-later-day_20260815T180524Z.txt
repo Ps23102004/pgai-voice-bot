@@ -1,0 +1,27 @@
+Scenario: reschedule-later-day
+
+[  2.08s] PATIENT: Hi, I need to reschedule an appointment.
+[ 13.66s] AGENT: This call may be recorded for quality and training purposes. Para español o prima y dos. Thanks for calling Pivot Point Orthopedics part of Pretty Good AI. How may I help you today?
+[ 14.30s] PATIENT: Hi, I need to move an appointment I have on Thursday.
+[ 15.31s] AGENT: Thank you.
+[ 15.73s] PATIENT: I'm Aisha Johnson. I have an appointment on Thursday at 2 PM.
+[ 16.83s] AGENT: Thank you.
+[ 17.17s] PATIENT: Is there anything else I can help you with today?
+[ 18.08s] AGENT: Thank you.
+[ 18.54s] PATIENT: I need to reschedule the Thursday appointment. Can I move it to later in the week?
+[ 20.14s] AGENT: Thank you.
+[ 20.59s] PATIENT: I was hoping to get it moved to a Friday afternoon if possible.
+[ 22.12s] AGENT: Thank you.
+[ 22.44s] PATIENT: Do you have anything on Friday afternoon?
+[ 26.50s] AGENT: You
+[ 27.13s] PATIENT: Oh, I'm sorry. Can you check for Friday afternoon openings?
+[ 28.19s] AGENT: Thank you.
+[ 28.75s] PATIENT: No, it looks like Friday is booked up completely. What else do you have?
+[ 31.84s] AGENT: You
+[ 32.34s] PATIENT: Is Saturday morning open at all?
+[ 33.26s] AGENT: You did leave.
+[ 33.85s] PATIENT: I see. Is there anything available on Friday morning before 1 PM?
+[ 34.95s] AGENT: Thank you.
+[ 35.50s] PATIENT: What about next Tuesday? I'd need something after 1 PM.
+[ 36.49s] AGENT: Thank you.
+[ 36.77s] PATIENT: 

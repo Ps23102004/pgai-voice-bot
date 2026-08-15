@@ -1,0 +1,51 @@
+Scenario: new-patient-first-visit
+
+[  1.67s] PATIENT: Hi, I'm trying to book an appointment.
+[  8.15s] AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos.
+[  9.03s] PATIENT: Oh, no, I'm good in English. I need to book an appointment with a doctor.
+[ 12.72s] AGENT: Thank you for calling Pivot Point Orthopedics. Would you like to...
+[ 13.25s] PATIENT: I need a general check-up. I was referred by my cardiologist.
+[ 14.32s] AGENT: Thank you.
+[ 14.76s] PATIENT: My name is Marcus Hill. I think I need to see someone for a general physical.
+[ 15.82s] AGENT: Thank you.
+[ 16.52s] PATIENT: My date of birth is... uh... is it October... the ninth? And the year is 1990?
+[ 20.80s] AGENT: You
+[ 21.43s] PATIENT: Uh, yeah. I'm 34. That should be right.
+[ 22.87s] AGENT: Thank you.
+[ 23.43s] PATIENT: Okay, so I was hoping to get in sometime in the next couple of weeks if possible.
+[ 24.54s] AGENT: Thank you.
+[ 24.98s] PATIENT: Whenever you can is fine by me. I'm pretty flexible.
+[ 28.00s] AGENT: You
+[ 28.83s] PATIENT: Well, if there's anything sooner, I'd really appreciate it. I'm a bit nervous, so sooner would be better.
+[ 30.05s] AGENT: Thank you.
+[ 30.46s] PATIENT: What days do you have open in the next ten days?
+[ 31.36s] AGENT: Thank you.
+[ 31.78s] PATIENT: Do you have anything available around Tuesday or Wednesday of next week?
+[ 32.84s] AGENT: Thank you.
+[ 33.32s] PATIENT: What time slots do you have then? I'm okay with morning or afternoon.
+[ 34.37s] AGENT: Thank you.
+[ 34.85s] PATIENT: Is there anything on the 15th? I could do morning or afternoon.
+[ 35.88s] AGENT: Thank you.
+[ 36.30s] PATIENT: What about the 17th? Is that open?
+[ 37.19s] AGENT: Thank you.
+[ 37.76s] PATIENT: Okay, the 17th... what times do you have on the 17th?
+[ 38.99s] AGENT: Thank you.
+[ 39.55s] PATIENT: Could I get an appointment for the 17th? Maybe in the afternoon?
+[ 43.47s] AGENT: You
+[ 43.98s] PATIENT: Yeah, the afternoon would be best for me.
+[ 44.85s] AGENT: Thank you.
+[ 45.44s] PATIENT: Can we get me scheduled for something on the 17th? Any time after 1 PM?
+[ 49.65s] AGENT: You
+[ 50.32s] PATIENT: Okay, I'll take the 2:30 PM slot on the 17th. Does that work?
+[ 54.51s] AGENT: You
+[ 55.61s] PATIENT: That's great. So, just to confirm, that's Marcus Hill, DOB is October 9th, 1990, for a general check-up on the 17th at 2:30 PM. Is that correct?
+[ 57.52s] AGENT: Thank you.
+[ 58.07s] PATIENT: Yes, that's all correct. Thank you so much for helping me get this set up.
+[ 59.10s] AGENT: Thank you.
+[ 59.52s] PATIENT: You're welcome. I appreciate your help. Bye.
+[ 62.84s] AGENT: You
+[ 63.20s] PATIENT: Goodbye.
+[ 63.96s] AGENT: Thank you.
+[ 64.21s] PATIENT: Bye.
+[ 68.50s] AGENT: You
+[ 68.90s] PATIENT: Bye.

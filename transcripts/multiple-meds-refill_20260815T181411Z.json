@@ -1,0 +1,51 @@
+{
+  "scenario_id": "multiple-meds-refill",
+  "stream_sid": "MZ66ddc35164785dc3eeb80bfe0746df5c",
+  "turns": [
+    {
+      "t": 1.39,
+      "role": "patient",
+      "text": "Hi, I'm calling to get some refills sorted out."
+    },
+    {
+      "t": 13.84,
+      "role": "agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol o prima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "t": 14.61,
+      "role": "patient",
+      "text": "I need refills for all my prescriptions right now. I've been meaning to call."
+    },
+    {
+      "t": 15.72,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 16.3,
+      "role": "patient",
+      "text": "I'm Terrell Brooks. My date of birth is January 14th, 1973."
+    },
+    {
+      "t": 17.5,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 18.25,
+      "role": "patient",
+      "text": "I have three things I take regularly. I need them all refilled. Can you help me figure out what's what?"
+    },
+    {
+      "t": 21.13,
+      "role": "agent",
+      "text": "We'll see you next time."
+    },
+    {
+      "t": 22.04,
+      "role": "patient",
+      "text": "Wait, can you look up my chart? I don't think I'm supposed to be seen next time. I need the meds now."
+    }
+  ]
+}

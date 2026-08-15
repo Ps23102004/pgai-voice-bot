@@ -1,0 +1,13 @@
+Scenario: cancel-morning-appointment
+
+[  1.23s] PATIENT: Hi, I need to cancel an appointment.
+[ 13.71s] AGENT: This call may be recorded for quality and training purposes. Para Español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[ 14.42s] PATIENT: I need to cancel the appointment I have coming up.
+[ 15.34s] AGENT: Thank you.
+[ 15.73s] PATIENT: It's Greg Sullivan. I have an appointment on Monday morning.
+[ 16.72s] AGENT: Thank you.
+[ 17.14s] PATIENT: Yes, I need to cancel the one for Monday.
+[ 19.62s] AGENT: We'll see you next time.
+[ 20.21s] PATIENT: It's the one I have in about a week. The Monday morning one.
+[ 21.19s] AGENT: Thank you.
+[ 21.81s] PATIENT: Can you pull up my schedule so I can tell you which one it is?

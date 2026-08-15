@@ -1,0 +1,61 @@
+{
+  "scenario_id": "cancel-morning-appointment",
+  "stream_sid": "MZ99c94371a5fa5d1a2fba84bb1d16631d",
+  "turns": [
+    {
+      "t": 1.23,
+      "role": "patient",
+      "text": "Hi, I need to cancel an appointment."
+    },
+    {
+      "t": 13.71,
+      "role": "agent",
+      "text": "This call may be recorded for quality and training purposes. Para Espa\u00f1ol, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "t": 14.42,
+      "role": "patient",
+      "text": "I need to cancel the appointment I have coming up."
+    },
+    {
+      "t": 15.34,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 15.73,
+      "role": "patient",
+      "text": "It's Greg Sullivan. I have an appointment on Monday morning."
+    },
+    {
+      "t": 16.72,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 17.14,
+      "role": "patient",
+      "text": "Yes, I need to cancel the one for Monday."
+    },
+    {
+      "t": 19.62,
+      "role": "agent",
+      "text": "We'll see you next time."
+    },
+    {
+      "t": 20.21,
+      "role": "patient",
+      "text": "It's the one I have in about a week. The Monday morning one."
+    },
+    {
+      "t": 21.19,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 21.81,
+      "role": "patient",
+      "text": "Can you pull up my schedule so I can tell you which one it is?"
+    }
+  ]
+}

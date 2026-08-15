@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+*.log
+.DS_Store
+# recordings/ and transcripts/ ARE deliverables per the challenge -- committed intentionally, not ignored

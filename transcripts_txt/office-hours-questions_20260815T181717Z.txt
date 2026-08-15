@@ -1,0 +1,17 @@
+Scenario: office-hours-questions
+
+[  1.39s] PATIENT: Hi, I was hoping to call and see what your hours are.
+[ 13.76s] AGENT: This call may be recorded for quality and training purposes. Para español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[ 14.51s] PATIENT: I'm calling about your regular business hours. I'm trying to drive over right now.
+[ 15.66s] AGENT: Thank you.
+[ 16.29s] PATIENT: Could you tell me what time you open on a Monday? I need to know if I can get here early.
+[ 17.46s] AGENT: Thank you.
+[ 17.99s] PATIENT: Just to be clear, are you open on Mondays at all? I'm driving from out of town.
+[ 22.19s] AGENT: You
+[ 22.91s] PATIENT: Is this the clinic at 1240 something road? I'm a little confused about the address.
+[ 24.10s] AGENT: Thank you.
+[ 24.53s] PATIENT: So, what are the regular hours for this location? I need to know before I head out.
+[ 25.68s] AGENT: Thank you.
+[ 26.18s] PATIENT: Okay, what is the correct address for this practice? I'm having trouble with the location.
+[ 27.36s] AGENT: Thank you.
+[ 27.76s] PATIENT: Great, thank you so much. Bye.

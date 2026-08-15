@@ -1,0 +1,31 @@
+{
+  "scenario_id": "insurance-acceptance-check",
+  "stream_sid": "MZ149f3f86e9bb517d5cec2e4584abbe4b",
+  "turns": [
+    {
+      "t": 0.76,
+      "role": "patient",
+      "text": "Hi, I'm trying to see if you guys take my new insurance."
+    },
+    {
+      "t": 13.79,
+      "role": "agent",
+      "text": "This call may be recorded for quality and training purposes. Para Espa\u00f1ol o Prima y Dos. Thanks for calling PithaPoint Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "t": 14.52,
+      "role": "patient",
+      "text": "I need to check about insurance coverage. I'm Robert Vance."
+    },
+    {
+      "t": 15.51,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 16.26,
+      "role": "patient",
+      "text": "I have a new plan, and I'm not totally sure what it's called. It's something with CareFirst, maybe?"
+    }
+  ]
+}

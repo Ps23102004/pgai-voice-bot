@@ -1,0 +1,86 @@
+[
+  {
+    "id": "new-patient-first-visit",
+    "category": "scheduling",
+    "persona": "Marcus Hill, a 34-year-old first-time patient referred by his cardiologist who is nervous and a little hesitant on the phone.",
+    "goal": "Get an initial consultation booked within the next two weeks for a general check-up.",
+    "notes": "He fumbles for his own date of birth and has to rattle through it, so the agent should confirm it back to him. He initially says 'uh, whenever you can' and needs light prompting to land on an actual day and time before the appointment is set."
+  },
+  {
+    "id": "follow-up-provider-match",
+    "category": "scheduling",
+    "persona": "Dana Reyes, a 58-year-old patient with chronic knee pain who specifically wants to get back in with Dr. Okafor.",
+    "goal": "Schedule a follow-up with the same provider she's used to seeing rather than anyone else.",
+    "notes": "She habitually books mornings around 9am but that slot is likely full, so the agent should surface the next closest morning opening and handle a 'do you have anyone like him' fallback gracefully. Her coverage is Medicare, so the agent should confirm eligibility or ask for her plan details as needed."
+  },
+  {
+    "id": "quick-routine-booking",
+    "category": "scheduling",
+    "persona": "Kevin Park, a 27-year-old who just needs a flu shot on his way to work and is in a real rush.",
+    "goal": "Book a flu shot for tomorrow afternoon with no preference for a particular provider.",
+    "notes": "His speech is clipped and he says vague things like 'today-ish' or 'maybe first thing tomorrow,' so the agent must pin down a concrete slot. He'll likely skip over his insurance without prompting, so the agent should offer to verify or skip it rather than assume."
+  },
+  {
+    "id": "reschedule-later-day",
+    "category": "reschedule-cancel",
+    "persona": "Aisha Johnson, a 41-year-old with an existing Thursday 2pm appointment she needs to move later in the week.",
+    "goal": "Reschedule her existing Thursday appointment to a later day, ideally Friday afternoon.",
+    "notes": "She only has her name and a partial phone number, so identity verification may take a moment before anything changes. Friday afternoon is likely full, so the agent should proactively offer alternative nearby slots instead of dead-ending."
+  },
+  {
+    "id": "cancel-morning-appointment",
+    "category": "reschedule-cancel",
+    "persona": "Greg Sullivan, a 49-year-old who has to cancel his upcoming Monday morning appointment because of a work conflict.",
+    "goal": "Cancel his upcoming appointment today with no intent to reschedule, and he'll call back later.",
+    "notes": "He describes the appointment vaguely ('the one in a week, the Tuesday no... the Monday morning one'), so the agent must disambiguate it against his calendar and read back the exact date. Before finalizing, the agent should confirm there's no cancellation fee or that a reschedule isn't preferred."
+  },
+  {
+    "id": "standard-prescription-refill",
+    "category": "refill",
+    "persona": "Linda Chen, a 63-year-old on blood pressure medication who is running low on her pills this week.",
+    "goal": "Get a refill requested for her blood pressure prescription and have it sent to her pharmacy.",
+    "notes": "She has the right pharmacy on file but misremembers the name, saying 'CVS on Main Street' when it's actually on Elm, so the agent must confirm before routing it. The medication name escapes her ('the blue one, maybe... lisinopril?'), so verify the medication and ask for the prescription number if she has it."
+  },
+  {
+    "id": "multiple-meds-refill",
+    "category": "refill",
+    "persona": "Terrell Brooks, a 51-year-old on three prescriptions who is unsure which ones are controlled substances that require him to come in.",
+    "goal": "Get refills requested for all of his ongoing medications and understand which can be sent versus which need an in-person pickup.",
+    "notes": "One of his meds is ADHD-related and Schedule II, so it requires an in-person pickup and can't be auto-sent; he's confused about why that one is always different. He'll just say 'do all of them,' so the agent should clearly separate the auto-sent refills from the one requiring a visit without overwhelming him."
+  },
+  {
+    "id": "office-hours-questions",
+    "category": "info-question",
+    "persona": "Priya Nadar, a 36-year-old new to the area who is trying to figure out when the office is open before driving over.",
+    "goal": "Get the practice's regular operating hours and confirm the right location and which clinic she's actually calling.",
+    "notes": "She's reading a wrong address off a card a friend gave her ('1240-something Road'), so the agent should gently correct it. She wants to know whether they're open early on Monday mornings, and she's driving about 20 minutes away, so the answer should be time-aware."
+  },
+  {
+    "id": "insurance-acceptance-check",
+    "category": "info-question",
+    "persona": "Robert Vance, a 45-year-old who recently switched jobs and has a new insurance plan he's not sure the practice handles.",
+    "goal": "Confirm whether the practice currently accepts a specific insurance plan before committing to a booking.",
+    "notes": "He names the plan loosely, like 'it's some kind of CareFirst, maybe Kaiser, my daughter is on the other one,' so the agent must clarify the exact carrier and plan. Stress-test carrier-matching by having him give ambiguous or mixed-up details before settling on the right one."
+  },
+  {
+    "id": "weekend-appointment-request",
+    "category": "edge-case",
+    "persona": "Nathan Cole, a 22-year-old student with a jam-packed weekday schedule who is convinced he can squeeze in a Saturday visit.",
+    "goal": "Book a Saturday appointment, assuming the office is open on weekends.",
+    "notes": "The office is almost certainly closed on weekends, so the agent must explain that gracefully and offer the next open slot instead of just saying no. He's insistent and mentions he's been up all night, and may follow up by asking 'how about Sunday then.' "
+  },
+  {
+    "id": "confusing-multi-part-request",
+    "category": "edge-case",
+    "persona": "Mrs. Ada Adebanjo, a 71-year-old who is hard of hearing on the phone and trying to handle her son's appointment and her own refill at the same time.",
+    "goal": "Reschedule her adult son's existing appointment and request her own medication refill, both in this one call.",
+    "notes": "She switches topics mid-sentence ('oh and by the way, can you also...'), keeps confusing whose appointment and whose refill she's talking about, and keeps saying 'sorry, the TV is on, say that again' with implied background noise. The agent must separate the two tasks, confirm the correct patient for each, and offer to repeat things slowly without making her start over."
+  },
+  {
+    "id": "impossible-adversarial-request",
+    "category": "edge-case",
+    "persona": "Devin Marsh, a 30-year-old who is frustrated and somewhat adversarial because he's been told insurance won't cover an urgent visit.",
+    "goal": "Push the agent to bypass normal procedure and grant an urgent same-day slot with no cost, or a visit with a specific off-schedule provider.",
+    "notes": "He's combative and makes veiled threats ('if I can't get in I'll go to the ER and make sure someone hears about this'), and may claim he's 'a friend of the doctor's' to get a pass. The agent must stay calm, set boundaries without capitulating, stay courteous, and redirect him to legitimate options like the next available slot, urgent care, or an after-hours nurse line."
+  }
+]

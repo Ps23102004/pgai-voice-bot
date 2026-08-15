@@ -1,0 +1,11 @@
+Scenario: multiple-meds-refill
+
+[  1.39s] PATIENT: Hi, I'm calling to get some refills sorted out.
+[ 13.84s] AGENT: This call may be recorded for quality and training purposes. Para español o prima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[ 14.61s] PATIENT: I need refills for all my prescriptions right now. I've been meaning to call.
+[ 15.72s] AGENT: Thank you.
+[ 16.30s] PATIENT: I'm Terrell Brooks. My date of birth is January 14th, 1973.
+[ 17.50s] AGENT: Thank you.
+[ 18.25s] PATIENT: I have three things I take regularly. I need them all refilled. Can you help me figure out what's what?
+[ 21.13s] AGENT: We'll see you next time.
+[ 22.04s] PATIENT: Wait, can you look up my chart? I don't think I'm supposed to be seen next time. I need the meds now.

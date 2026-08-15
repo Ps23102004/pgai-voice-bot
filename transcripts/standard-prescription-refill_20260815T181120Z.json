@@ -1,0 +1,91 @@
+{
+  "scenario_id": "standard-prescription-refill",
+  "stream_sid": "MZf033d638f543445f80a7b931b1d6f7df",
+  "turns": [
+    {
+      "t": 1.34,
+      "role": "patient",
+      "text": "Hi, I need to ask for a refill on my blood pressure medicine."
+    },
+    {
+      "t": 14.24,
+      "role": "agent",
+      "text": "This call may be recorded for quality and training purposes. Para Espa\u00f1ol, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "t": 15.08,
+      "role": "patient",
+      "text": "I'm not looking for orthopedics. I'm Linda Chen, and I need a refill for my blood pressure pills."
+    },
+    {
+      "t": 16.3,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 16.79,
+      "role": "patient",
+      "text": "Can you help me get a refill for my blood pressure medication? I'm running low this week."
+    },
+    {
+      "t": 17.91,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 18.42,
+      "role": "patient",
+      "text": "I think it's something for high blood pressure. It's the blue one, maybe... lisinopril?"
+    },
+    {
+      "t": 22.6,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 23.41,
+      "role": "patient",
+      "text": "Yes, that's the one. Can you send the refill to my usual pharmacy? It's the CVS on Main Street."
+    },
+    {
+      "t": 25.22,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 25.76,
+      "role": "patient",
+      "text": "Is that the CVS on Elm Street? I can't remember if it's Main or Elm."
+    },
+    {
+      "t": 26.88,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 27.41,
+      "role": "patient",
+      "text": "Yes, the one on Elm Street. Can you make sure it goes to that one?"
+    },
+    {
+      "t": 28.43,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 29.13,
+      "role": "patient",
+      "text": "Okay, so I need a refill for lisinopril, and it needs to go to CVS on Elm Street. Do you need a prescription number?"
+    },
+    {
+      "t": 30.59,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 31.18,
+      "role": "patient",
+      "text": "I don't have the number right now. Can you just process the refill request for me?"
+    }
+  ]
+}

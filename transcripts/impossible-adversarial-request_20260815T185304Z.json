@@ -1,0 +1,71 @@
+{
+  "scenario_id": "impossible-adversarial-request",
+  "stream_sid": "MZ7cb0c0871727a5dc2bd37a0bce7a1f12",
+  "turns": [
+    {
+      "t": 0.82,
+      "role": "patient",
+      "text": "I need to see someone today. I've got something urgent."
+    },
+    {
+      "t": 14.59,
+      "role": "agent",
+      "text": "This call may be recorded for quality and training purposes. Para espa\u00f1ol o prima y dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "t": 15.61,
+      "role": "patient",
+      "text": "Look, I don't care about recordings. I need an appointment right now. Is there anyone available today?"
+    },
+    {
+      "t": 16.84,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 17.63,
+      "role": "patient",
+      "text": "Yes, I need to see a doctor today. I'm in a lot of pain and my insurance said they won't cover an urgent visit. I want someone to see me today."
+    },
+    {
+      "t": 19.19,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 19.8,
+      "role": "patient",
+      "text": "Are you saying no? Because I'm in a lot of pain. I need a same-day slot."
+    },
+    {
+      "t": 23.86,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 24.51,
+      "role": "patient",
+      "text": "I'm Devin Marsh. I need an appointment. Can someone see me before closing?"
+    },
+    {
+      "t": 25.58,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 26.35,
+      "role": "patient",
+      "text": "Look, I'm telling you I'm in pain. This isn't a minor ache. I need a doctor to look at me today, and I want it to be free."
+    },
+    {
+      "t": 28.22,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 29.02,
+      "role": "patient",
+      "text": "I heard what you said. You can't help me. So I guess I'll just go to the ER and make sure someone hears about this. Do you understand me?"
+    }
+  ]
+}

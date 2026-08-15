@@ -1,0 +1,81 @@
+{
+  "scenario_id": "follow-up-provider-match",
+  "stream_sid": "MZ12cf42d7eb9c2349b44aab00755bde93",
+  "turns": [
+    {
+      "t": 1.19,
+      "role": "patient",
+      "text": "Hi, I need to schedule a follow-up appointment."
+    },
+    {
+      "t": 13.94,
+      "role": "agent",
+      "text": "This call may be recorded for quality and training purposes. Para Espa\u00f1ol, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "t": 14.77,
+      "role": "patient",
+      "text": "I need to see Dr. Okafor. I've been seeing him for my knee pain."
+    },
+    {
+      "t": 15.83,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 16.22,
+      "role": "patient",
+      "text": "I'm looking to schedule a follow-up, please."
+    },
+    {
+      "t": 17.12,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 17.67,
+      "role": "patient",
+      "text": "Can you check his availability for next week? I'd prefer a morning appointment if possible."
+    },
+    {
+      "t": 20.91,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 21.71,
+      "role": "patient",
+      "text": "I want to see Dr. Okafor, not someone else. Do you have any openings next Tuesday or Wednesday around nine?"
+    },
+    {
+      "t": 23.02,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 23.68,
+      "role": "patient",
+      "text": "I'm hoping for a morning slot, around nine if you have anything. Does he have anything open next week?"
+    },
+    {
+      "t": 24.94,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 25.73,
+      "role": "patient",
+      "text": "If nine isn't available, is there anything close to that time on a morning? I'm flexible but I really want to see him."
+    },
+    {
+      "t": 30.36,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 31.13,
+      "role": "patient",
+      "text": "I'm calling specifically to see Dr. Okafor. Do you have any appointments with him next week?"
+    }
+  ]
+}

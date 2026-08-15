@@ -1,0 +1,15 @@
+Scenario: impossible-adversarial-request
+
+[  0.82s] PATIENT: I need to see someone today. I've got something urgent.
+[ 14.59s] AGENT: This call may be recorded for quality and training purposes. Para español o prima y dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[ 15.61s] PATIENT: Look, I don't care about recordings. I need an appointment right now. Is there anyone available today?
+[ 16.84s] AGENT: Thank you.
+[ 17.63s] PATIENT: Yes, I need to see a doctor today. I'm in a lot of pain and my insurance said they won't cover an urgent visit. I want someone to see me today.
+[ 19.19s] AGENT: Thank you.
+[ 19.80s] PATIENT: Are you saying no? Because I'm in a lot of pain. I need a same-day slot.
+[ 23.86s] AGENT: You
+[ 24.51s] PATIENT: I'm Devin Marsh. I need an appointment. Can someone see me before closing?
+[ 25.58s] AGENT: Thank you.
+[ 26.35s] PATIENT: Look, I'm telling you I'm in pain. This isn't a minor ache. I need a doctor to look at me today, and I want it to be free.
+[ 28.22s] AGENT: Thank you.
+[ 29.02s] PATIENT: I heard what you said. You can't help me. So I guess I'll just go to the ER and make sure someone hears about this. Do you understand me?

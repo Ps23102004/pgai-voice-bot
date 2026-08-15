@@ -1,0 +1,13 @@
+Scenario: confusing-multi-part-request
+
+[  2.26s] PATIENT: Hello, I need to talk about an appointment and a prescription.
+[ 14.18s] AGENT: This call may be recorded for quality and training purposes. Para Español o Prima y Dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[ 15.00s] PATIENT: Oh, yes. I need to move my son's appointment. His appointment is on the 14th.
+[ 16.17s] AGENT: Thank you.
+[ 16.61s] PATIENT: Can you check if there are any openings for him next week?
+[ 17.57s] AGENT: Thank you.
+[ 18.11s] PATIENT: Oh and by the way, can you also help me with my blood pressure pills? I need a refill.
+[ 22.80s] AGENT: You
+[ 23.39s] PATIENT: My refill. I need my refill.
+[ 27.27s] AGENT: You
+[ 27.90s] PATIENT: My name is Ada Adebanjo. I need my refill.

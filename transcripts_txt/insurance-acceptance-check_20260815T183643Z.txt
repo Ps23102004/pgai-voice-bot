@@ -1,0 +1,7 @@
+Scenario: insurance-acceptance-check
+
+[  0.76s] PATIENT: Hi, I'm trying to see if you guys take my new insurance.
+[ 13.79s] AGENT: This call may be recorded for quality and training purposes. Para Español o Prima y Dos. Thanks for calling PithaPoint Orthopedics, part of Pretty Good AI. How may I help you today?
+[ 14.52s] PATIENT: I need to check about insurance coverage. I'm Robert Vance.
+[ 15.51s] AGENT: Thank you.
+[ 16.26s] PATIENT: I have a new plan, and I'm not totally sure what it's called. It's something with CareFirst, maybe?

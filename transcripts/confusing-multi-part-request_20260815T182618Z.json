@@ -1,0 +1,61 @@
+{
+  "scenario_id": "confusing-multi-part-request",
+  "stream_sid": "MZ791528152e8a41958d7d7377d4464af5",
+  "turns": [
+    {
+      "t": 2.26,
+      "role": "patient",
+      "text": "Hello, I need to talk about an appointment and a prescription."
+    },
+    {
+      "t": 14.18,
+      "role": "agent",
+      "text": "This call may be recorded for quality and training purposes. Para Espa\u00f1ol o Prima y Dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?"
+    },
+    {
+      "t": 15.0,
+      "role": "patient",
+      "text": "Oh, yes. I need to move my son's appointment. His appointment is on the 14th."
+    },
+    {
+      "t": 16.17,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 16.61,
+      "role": "patient",
+      "text": "Can you check if there are any openings for him next week?"
+    },
+    {
+      "t": 17.57,
+      "role": "agent",
+      "text": "Thank you."
+    },
+    {
+      "t": 18.11,
+      "role": "patient",
+      "text": "Oh and by the way, can you also help me with my blood pressure pills? I need a refill."
+    },
+    {
+      "t": 22.8,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 23.39,
+      "role": "patient",
+      "text": "My refill. I need my refill."
+    },
+    {
+      "t": 27.27,
+      "role": "agent",
+      "text": "You"
+    },
+    {
+      "t": 27.9,
+      "role": "patient",
+      "text": "My name is Ada Adebanjo. I need my refill."
+    }
+  ]
+}

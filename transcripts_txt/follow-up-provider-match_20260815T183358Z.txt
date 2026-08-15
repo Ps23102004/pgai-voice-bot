@@ -1,0 +1,17 @@
+Scenario: follow-up-provider-match
+
+[  1.19s] PATIENT: Hi, I need to schedule a follow-up appointment.
+[ 13.94s] AGENT: This call may be recorded for quality and training purposes. Para Español, oprima el dos. Thanks for calling Pivot Point Orthopedics, part of Pretty Good AI. How may I help you today?
+[ 14.77s] PATIENT: I need to see Dr. Okafor. I've been seeing him for my knee pain.
+[ 15.83s] AGENT: Thank you.
+[ 16.22s] PATIENT: I'm looking to schedule a follow-up, please.
+[ 17.12s] AGENT: Thank you.
+[ 17.67s] PATIENT: Can you check his availability for next week? I'd prefer a morning appointment if possible.
+[ 20.91s] AGENT: You
+[ 21.71s] PATIENT: I want to see Dr. Okafor, not someone else. Do you have any openings next Tuesday or Wednesday around nine?
+[ 23.02s] AGENT: Thank you.
+[ 23.68s] PATIENT: I'm hoping for a morning slot, around nine if you have anything. Does he have anything open next week?
+[ 24.94s] AGENT: Thank you.
+[ 25.73s] PATIENT: If nine isn't available, is there anything close to that time on a morning? I'm flexible but I really want to see him.
+[ 30.36s] AGENT: You
+[ 31.13s] PATIENT: I'm calling specifically to see Dr. Okafor. Do you have any appointments with him next week?
